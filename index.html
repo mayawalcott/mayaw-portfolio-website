@@ -1,70 +1,60 @@
 <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-        <!--==================== UNICONS ====================-->
-        
-        
-        <!--==================== SWIPER CSS ====================-->
-        <link rel="stylesheet" href="">
-        
-        <!--==================== CSS ====================-->
-        <link rel="stylesheet" href="">
-
-        <title>Responsive Portfolio Website</title>
-    </head>
-    <body>
-        <!--==================== HEADER ====================-->
-        <header class="header" id="header">
-            
-        </header>
-
-        <!--==================== MAIN ====================-->
-        <main class="main">
-            <!--==================== HOME ====================-->
-            <section class="home section" id="home">
-                <h1>Maya Walcott</h1>
-                <h3>UCF Student • Computer Science • Art + Technology</h3>
-                <p>University of Miami '25 — B.S. Computer Science, Minor in Mathematics. Now at UCF exploring where art meets technology.</p>
-                <a href="#about">About Me</a>
-                <a href="#portfolio">My Projects</a>
-            </section>
-
-            <!--==================== ABOUT ====================-->
-            <section class="about section" id="about">
-                <h2>About Me</h2>
-                <p>I spent three and a half years at the University of Miami, where I graduated in 2025 with a B.S. in Computer Science and a minor in Mathematics. During my time there, I discovered my interest in both technology and art, inspiring me to explore ways to bring the two together.</p>
-                <p>Alongside my studies, I worked in food service throughout college and spent a year as a social media manager, where I explored my creative side through digital content and social media. These experiences helped me develop my communication, teamwork, and creative skills.</p>
-                <p>Now, I am in my first year at the University of Central Florida, where I am continuing to expand my technical knowledge while exploring new ways to merge art and technology.</p>
-            </section>
-
-            <!--==================== PORTFOLIO ====================-->
-            <section class="portfolio section" id="portfolio">
-                <h2>My Projects</h2>
-                
-            </section>
-
-            <!--==================== CONTACT ME ====================-->
-            <section class="contact section" id="contact">
-                <h2>Contact Me</h2>
-                <a> href="mailto:ma515009@ucf.edu"</a>
-            </section>
-        </main>
-
-        <!--==================== FOOTER ====================-->
-        <footer class="footer">
-         
-        </footer>
-        
-        <!--==================== SCROLL TOP ====================-->
-        
-
-        <!--==================== SWIPER JS ====================-->
-        <script src=""></script>
-
-        <!--==================== MAIN JS ====================-->
-        <script src=""></script>
-    </body>
-</html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maya Walcott - Portfolio</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+:root{
+  --header-height:3rem;
+  --hue-color:250;
+  --first-color:hsl(var(--hue-color),69%,61%);
+  --first-color-alt:hsl(var(--hue-color),57%,53%);
+  --first-color-lighter:hsl(var(--hue-color),92%,85%);
+  --title-color:hsl(var(--hue-color),8%,15%);
+  --text-color:hsl(var(--hue-color),8%,45%);
+  --text-color-light:hsl(var(--hue-color),8%,65%);
+  --input-color:hsl(var(--hue-color),70%,96%);
+  --body-color:hsl(var(--hue-color),60%,99%);
+  --container-color:#fff;
+  --body-font:'Poppins',sans-serif;
+  --big-font-size:2rem; --h1-font-size:1.5rem; --h2-font-size:1.25rem; --h3-font-size:1.125rem;
+  --normal-font-size:.938rem; --small-font-size:.813rem; --smaller-font-size:.75rem;
+  --font-medium:500; --font-semi-bold:600;
+  --mb-0-25:.25rem; --mb-0-5:.5rem; --mb-0-75:.75rem; --mb-1:1rem; --mb-1-5:1.5rem; --mb-2:2rem; --mb-2-5:2.5rem; --mb-3:3rem;
+  --z-fixed:100;
+}
+@media screen and (min-width:968px){:root{--big-font-size:3rem;--h1-font-size:2.25rem;--h2-font-size:1.5rem;--h3-font-size:1.25rem;--normal-font-size:1rem;--small-font-size:.875rem;--smaller-font-size:.813rem}}
+*{box-sizing:border-box;padding:0;margin:0} html{scroll-behavior:smooth}
+body{margin:0 0 var(--header-height) 0;font-family:var(--body-font);font-size:var(--normal-font-size);background:var(--body-color);color:var(--text-color)}
+h1,h2,h3,h4{color:var(--title-color);font-weight:var(--font-semi-bold)} ul{list-style:none} a{text-decoration:none;color:inherit} img{max-width:100%;height:auto}
+.section{padding:2rem 0 4rem}.section__title{font-size:var(--h1-font-size);color:var(--title-color)}.section__subtitle{display:block;font-size:var(--small-font-size);margin-bottom:var(--mb-3)}.section__title,.section__subtitle{text-align:center}
+.container{max-width:768px;margin-left:auto;margin-right:auto;padding:0 1.5rem}.grid{display:grid;gap:1.5rem}
+.header{width:100%;position:fixed;top:0;left:0;z-index:var(--z-fixed);background:var(--body-color);box-shadow:0 1px 10px rgba(0,0,0,.08)}
+.nav{height:var(--header-height);display:flex;justify-content:space-between;align-items:center;max-width:968px;margin:0 auto;padding:0 1.5rem}
+.nav__logo{font-weight:var(--font-semi-bold);color:var(--title-color);font-size:1.1rem}.nav__logo span{color:var(--first-color)}
+.nav__list{display:flex;gap:1.5rem}.nav__link{font-size:var(--small-font-size);font-weight:var(--font-medium);color:var(--title-color)}.nav__link:hover{color:var(--first-color)}
+.home{padding-top:6rem}.home__container{gap:1rem}.home__content{grid-template-columns:.5fr 3fr;padding-top:3.5rem;align-items:center}
+.home__social{display:grid;grid-template-columns:max-content;row-gap:1rem}.home__social-icon{font-size:1.25rem;color:var(--first-color)}
+.home__blob{width:200px;fill:var(--first-color)}
+.home__data{grid-column:1/3}.home__title{font-size:var(--big-font-size)}.home__subtitle{font-size:var(--h3-font-size);color:var(--text-color);font-weight:var(--font-medium);margin-bottom:var(--mb-0-75)}
+.home__description{margin-bottom:var(--mb-2)}.home__scroll{display:flex;align-items:center;gap:.5rem;margin-top:var(--mb-2);color:var(--first-color);font-size:var(--small-font-size)}
+.button{display:inline-block;background:var(--first-color);color:#fff;padding:1rem;border-radius:.5rem;font-weight:var(--font-medium)}.button:hover{background:var(--first-color-alt)}.button--flex{display:inline-flex;align-items:center;gap:.5rem}
+.about__img{width:200px;border-radius:.5rem;justify-self:center;background:var(--first-color-lighter);height:220px;display:flex;align-items:center;justify-content:center;font-size:3rem;font-weight:600;color:var(--first-color)}
+.about__description{margin-bottom:var(--mb-2-5)}.about__info{display:flex;justify-content:space-evenly;margin-bottom:var(--mb-2-5)}.about__info-title{font-size:var(--h2-font-size);font-weight:var(--font-semi-bold);color:var(--title-color);display:block;text-align:center}.about__info-name{font-size:var(--smaller-font-size);display:block;text-align:center}
+.contact__container{row-gap:3rem}.contact__information{display:flex;margin-bottom:var(--mb-2)}.contact__icon{font-size:2rem;color:var(--first-color);margin-right:var(--mb-0-75)}.contact__title{font-size:var(--h3-font-size);font-weight:var(--font-medium)}.contact__subtitle{font-size:var(--small-font-size);color:var(--text-color-light)}
+.contact__form{display:grid;gap:1rem}.contact__input{width:100%;background:var(--input-color);color:var(--text-color);font-family:var(--body-font);font-size:var(--normal-font-size);border:none;outline:none;padding:.75rem 1rem;border-radius:.5rem}.contact__label{font-size:var(--smaller-font-size);color:var(--title-color)}
+.footer{padding-top:2rem}.footer__bg{background:var(--first-color);padding:2rem 0 3rem}.footer__title{font-size:var(--h1-font-size);margin-bottom:var(--mb-0-25);color:#fff}.footer__subtitle{font-size:var(--small-font-size);color:#fff}.footer__copy{font-size:var(--smaller-font-size);text-align:center;color:var(--text-color-light);margin-top:3rem}
+@media screen and (max-width:767px){.nav__list{display:none}}
+@media screen and (min-width:768px){.container{margin-left:auto;margin-right:auto}.home__container{row-gap:5rem}.home__content{padding-top:5.5rem;column-gap:2rem}.home__blob{width:270px}.home__scroll{margin-top:2rem}.about__container{column-gap:5rem}.contact__container{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header class="header" id="header"><nav class="nav container"><a href="#" class="nav__logo">Maya<span>.</span></a><div class="nav__menu"><ul class="nav__list grid"><li><a href="#home" class="nav__link">Home</a></li><li><a href="#about" class="nav__link">About</a></li><li><a href="#contact" class="nav__link">Contact</a></li></ul></div><div class="nav__btns"><span>🌙</span></div></nav></header>
+<main class="main">
+<section class="home section" id="home"><div class="home__container container grid"><div class="home__content grid"><div class="home__social"><a href="#" class="home__social-icon">in</a><a href="#" class="home__social-icon">⌥</a><a href="mailto:ma515009@ucf.edu" class="home__social-icon">✉️</a></div>
+<div class="home__img">
+<svg class="home__blob" viewBox="0 0 200 187" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><mask id="mask0" mask-type="alpha"><path d="M190.312 36.4879C206.582 62.1187 201.309 102.826 182.328 134.186C163.346 165.547 130.807 187.559 100.226 186.353C69.6454 185.297 41.0228 161.023 21.7403 129.362C2.45775 97.8511 -7.48481 59.1033 6.67581 34.5279C20.9871 10.1032 59.7028 -0.149132 97.9666 0.00163737C136.23 0.303176 174.193 10.857 190.312 36.4879Z"/></mask><g mask="url(#mask0)"><path d="M190.312 36.4879C206.582 62.1187 201.309 102.826 182.328 134.186C163.346 165.547 130.807 187.559 100.226 186.353C69.6454 185.297 41.0228 161.023 21.7403 129.362C2.45775 97.8511 -7.48481 59.1033 6.67581 34.5279C20.9871 10.1032 59.7028 -0.149132 97.9666 0.00163737C136.23 0.303176 174.193 10.857 190.312 36.4879Z"/><text x="100" y="105" text-anchor="middle" font-size="52" font-weight="600" fill="#fff" font-family="Poppins">MW</text></g></svg>
+</div>
+<div class="home__data"><h1 class="home
